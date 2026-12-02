@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>ข้อมูลนักศึกษา</title>
+    <title>Student Information</title>
 </head>
 <body>
 <?php
-$firstName = "อุกฤษฎ์";
-$lastName  = "คุ้มไพรันต์";
+$firstName = "Aukrit";
+$lastName  = "Kumpairun";
 $year      = 4;
-$major     = "วิทยาการและเทคโนโลยีดิจิทัล (Digital Science and Technology)";
+$major     = "Digital Science and Technology";
 
-echo "<h1>ข้อมูลนักศึกษา</h1>";
-echo "<p>ชื่อ: $firstName</p>";
-echo "<p>นามสกุล: $lastName</p>";
-echo "<p>ชั้นปี: $year</p>";
-echo "<p>สาขาวิชา: $major</p>";
+echo "<h1>Student Information</h1>";
+echo "<p>First name: $firstName</p>";
+echo "<p>Last name: $lastName</p>";
+echo "<p>Year: $year</p>";
+echo "<p>Major: $major</p>";
 ?>
 </body>
 </html>
