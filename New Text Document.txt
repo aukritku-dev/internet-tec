@@ -1,0 +1,25 @@
+Username and password Cloud
+
+->> Click <--
+
+IP Cloud Server: 119.59.102.161
+
+Use GitBash:
+ssh -p 2222 your_account@119.59.102.161
+
+Path-Directory of your cloud space:
+/var/www/html/std6xxxxxx
+
+Run the PHP script:
+http://119.59.102.161/std6xxxxxx
+
+DB (MySQL)
+
+http://119.59.102.161/nindamdb/
+
+Test Script:
+
+- Use FileZilla - FTP for transfer file php to Cloud (Read more: https://filezilla-project.org/)
+- Lean form this web for first page php: https://www.w3schools.com/php/default.asp
+
+Write your PHP Code and run test first PHP Script!
